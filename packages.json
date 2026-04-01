@@ -1,0 +1,10 @@
+[
+    {
+        "package": "r3",
+        "url": "https://github.com/rostools/r3"
+    },
+    {
+        "package": "prodigenr",
+        "url": "https://github.com/rostools/prodigenr"
+    }
+]
